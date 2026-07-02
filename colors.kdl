@@ -1,0 +1,12 @@
+color "_default" {
+    primary "#ecbe7f"
+    secondary "#e89f71"
+}
+color "ruan-mei" {
+    primary "#a7e1d8"
+    secondary "#99b4c5"
+}
+color "the-herta" {
+    primary "#c2b0e3"
+    secondary "#c097b9"
+}
